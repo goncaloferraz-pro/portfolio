@@ -3,7 +3,7 @@
 
 # AI Practice — the working record
 
-**Period covered:** March–November 2026 · **857 documented sessions** · **examples shown:** 18, drawn from 29 May – 3 November 2026
+**Period covered:** March–December 2026 · **878 documented sessions** · **examples shown:** 18, drawn from 29 May – 27 November 2026
 
 A UX lead who, in March 2026, stopped using AI as a writing assistant and
 rebuilt the practice around it — toolchain, delivery process, quality gates,
@@ -33,9 +33,9 @@ Transcripts, PDFs, screenshots, analytics exports, legacy vendor diagrams, a com
 
 Prototypes rebuilt before the meeting they are for. A phase deck re-cut and deployed to a live URL with twenty minutes' notice. A specification updated in the room as the decision lands, rather than reconstructed from notes a day later. The gap being closed is between a decision and the artifact that records it.
 
-- **A closed exposure turned out not to be closed, and the standing test for it was measuring the wrong thing** — 113 deployments removed; the remaining lever — a firewall rule that only the account owner can create — named and handed over rather than worked around. *(Sep 2026)*
-- **Phase D handoff presentation updated and deployed under time pressure** — Delivered a Phase D-accurate presentation artifact from a Phase A deck in under 20 minutes; no design work required. *(Jun 2026)*
-- **Live client meeting UX support: Figma comment capture and real-time RBAC retrieval** — Decisions that would otherwise require a follow-up cycle were captured and locked in real time. *(Jun 2026)*
+- **Phase D handoff presentation updated and deployed under time pressure** — Delivered a Phase D-accurate presentation artifact from a Phase A deck in under 20 minutes; no design work required — the structural pattern was already in the deck. *(Jun 2026)*
+- **Live client meeting UX support: Figma comment capture and real-time RBAC retrieval** — Decisions that would otherwise require a follow-up cycle were captured and locked in real time; the designer received actionable direction before the meeting ended. *(Jun 2026)*
+- **Real-time design session support for the connections page** — Zero post-meeting documentation lag — the specification was current the moment the meeting ended. *(Jun 2026)*
 
 *19 further documented sessions in this area.*
 
@@ -43,11 +43,11 @@ Prototypes rebuilt before the meeting they are for. A phase deck re-cut and depl
 
 A specialist agent roster with governed handoffs, custom MCP servers, per-agent vector knowledge bases, a spec-to-code pipeline that files its own questions as tickets, retrieval and memory hooks, observability on every tool call.
 
+- **Morning run profiled and its helper agents cut down by bundling their inputs** — API calls fell from 16 to 4 and from 26 to 10, and cache reads from 1.28M to 0.24M and from 2.91M to 1.15M. *(Nov 2026)*
 - **A blind comparison replaced the model that writes the memory system, then a judged cleanup archived 414 junk entries** — The choice rested on evidence rather than preference, and retrieval now draws on durable entries. *(Oct 2026)*
 - **Recovering a mail ingest after a subagent silently lost most of the payload** — Removed a silent data-loss mode from the pipeline: bodies now come from source of record, not from model retyping. *(Nov 2026)*
-- **Silent-zero sweep, Tier 3: ten silent outcomes in the inbox chain made loud** — Silence can no longer pass for health: each failure mode now reports itself, so the person operating the pipeline learns about problems at the time they occur. *(Oct 2026)*
 
-*78 further documented sessions in this area.*
+*81 further documented sessions in this area.*
 
 ### Catch what is wrong before it reaches the client
 
@@ -63,7 +63,7 @@ AI produces plausible work, and plausible is the dangerous failure mode — it s
 
 Model selection treated as an architectural decision with a written routing standard, not a runtime default. Metered API calls measured, then moved to local inference where quality allows. Context overhead audited the way anyone else would audit a cloud bill. The capability is worth nothing if it only works on someone else's budget.
 
-- **Completed billing-deadline migration: all automation defaults now on local models** — Met the billing deadline fifteen days early; preserved the metered path for quality-sensitive cases. *(May 2026)*
+- **Completed billing-deadline migration: all automation defaults now on local models** — Met the billing deadline fifteen days early; preserved the metered path for quality-sensitive cases; closed a compliance risk class across the full automation stack. *(May 2026)*
 - **A zero-token watchdog for an unattended agent poller** — Monitoring now costs zero tokens per check and no longer depends on an open session, so an unattended automation is watched continuously at no running cost. *(Oct 2026)*
 - **Local model stack consolidated to two models** — Fixed a bug silently degrading every cron synthesis run; simplified the local model stack. *(May 2026)*
 
@@ -111,5 +111,5 @@ contributed, what was produced, what it was worth — in a dated working record
 kept privately and available on request. This page is generated from that
 record, so the two cannot drift apart.
 
-*857 sessions recorded between 2026-03-06 and 2026-11-24; 226 of them logged but not written up. Regenerated from both sources on every update.*
+*878 sessions recorded between 2026-03-06 and 2026-12-02; 228 of them logged but not written up. Regenerated from both sources on every update.*
 
