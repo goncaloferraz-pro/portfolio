@@ -3,7 +3,7 @@
 
 # AI Practice — the working record
 
-**Period covered:** March–December 2026 · **878 documented sessions** · **examples shown:** 18, drawn from 29 May – 27 November 2026
+**Period covered:** March–December 2026 · **922 documented sessions** · **examples shown:** 18, drawn from 31 May – 4 December 2026
 
 A UX lead who, in March 2026, stopped using AI as a writing assistant and
 rebuilt the practice around it — toolchain, delivery process, quality gates,
@@ -23,11 +23,11 @@ a real fix.
 
 Transcripts, PDFs, screenshots, analytics exports, legacy vendor diagrams, a competitor's live site, someone else's codebase — the input is never clean. The work is getting from that to one specification a designer can draw from, a developer can build from, and a client will sign, with the open questions named as questions instead of quietly guessed.
 
+- **Wireframes packaged for an AI-driven design handoff** — The designer received a self-contained, reviewed package rather than a raw canvas. *(Dec 2026)*
 - **Pivot PRD and Phase 4 backend spec authored and QA-gated** — Took a strategic pivot from decision to a build-ready, gap-checked specification in one session, catching four major spec gaps before any code was written. *(Jul 2026)*
 - **Role-specific design and development handoff packages authored from UX deliverables** — Turned a strategy-and-wireframe deliverable set into an actionable build brief for two disciplines in a single session. *(Jun 2026)*
-- **Phase A strategy deliverables synthesized from briefing materials** — Completed Phase A before a client presentation; all deliverables verified clean of restricted sponsor attribution before distribution. *(Jun 2026)*
 
-*17 further documented sessions in this area.*
+*18 further documented sessions in this area.*
 
 ### Deliver at the speed the conversation is actually moving
 
@@ -43,11 +43,11 @@ Prototypes rebuilt before the meeting they are for. A phase deck re-cut and depl
 
 A specialist agent roster with governed handoffs, custom MCP servers, per-agent vector knowledge bases, a spec-to-code pipeline that files its own questions as tickets, retrieval and memory hooks, observability on every tool call.
 
+- **Weekly sweeps now write to the store agents search** — Agent search results will track the weekly sweeps instead of drifting behind them. *(Dec 2026)*
+- **Corrupted knowledge base repaired by specialist agents** — The firm's agents search a clean knowledge base again, with every change traceable. *(Dec 2026)*
 - **Morning run profiled and its helper agents cut down by bundling their inputs** — API calls fell from 16 to 4 and from 26 to 10, and cache reads from 1.28M to 0.24M and from 2.91M to 1.15M. *(Nov 2026)*
-- **A blind comparison replaced the model that writes the memory system, then a judged cleanup archived 414 junk entries** — The choice rested on evidence rather than preference, and retrieval now draws on durable entries. *(Oct 2026)*
-- **Recovering a mail ingest after a subagent silently lost most of the payload** — Removed a silent data-loss mode from the pipeline: bodies now come from source of record, not from model retyping. *(Nov 2026)*
 
-*81 further documented sessions in this area.*
+*85 further documented sessions in this area.*
 
 ### Catch what is wrong before it reaches the client
 
@@ -65,9 +65,9 @@ Model selection treated as an architectural decision with a written routing stan
 
 - **Completed billing-deadline migration: all automation defaults now on local models** — Met the billing deadline fifteen days early; preserved the metered path for quality-sensitive cases; closed a compliance risk class across the full automation stack. *(May 2026)*
 - **A zero-token watchdog for an unattended agent poller** — Monitoring now costs zero tokens per check and no longer depends on an open session, so an unattended automation is watched continuously at no running cost. *(Oct 2026)*
-- **Local model stack consolidated to two models** — Fixed a bug silently degrading every cron synthesis run; simplified the local model stack. *(May 2026)*
+- **A blind evaluation moved the documentation sweep off a local model** — The model choice rests on measured results, and the sweep got both better and cheaper. *(Dec 2026)*
 
-*9 further documented sessions in this area.*
+*10 further documented sessions in this area.*
 
 ### Turn commercial pressure into a scope somebody can defend upstream
 
@@ -111,5 +111,5 @@ contributed, what was produced, what it was worth — in a dated working record
 kept privately and available on request. This page is generated from that
 record, so the two cannot drift apart.
 
-*878 sessions recorded between 2026-03-06 and 2026-12-02; 228 of them logged but not written up. Regenerated from both sources on every update.*
+*922 sessions recorded between 2026-03-06 and 2026-12-10; 234 of them logged but not written up. Regenerated from both sources on every update.*
 
