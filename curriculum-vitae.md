@@ -134,7 +134,7 @@ The institute trained thousands of professionals who now occupy senior and leade
 
 ## Education
 
-**Master of Arts, Education** *(Coursework and research completed; thesis in progress)*
+**Master of Arts, Education** *(Coursework completed)*
 Pontifícia Universidade Católica do Paraná (PUCPR) · 2015–2016
 Research focus: Liberal Arts in the context of Complexity and Teacher Formation. CAPES scholar under the supervision of Dr. Ricardo Tescarolo.
 
