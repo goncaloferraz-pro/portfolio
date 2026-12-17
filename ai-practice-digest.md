@@ -3,7 +3,7 @@
 
 # AI Practice — the working record
 
-**Period covered:** March–December 2026 · **922 documented sessions** · **examples shown:** 18, drawn from 31 May – 4 December 2026
+**Period covered:** March–December 2026 · **959 documented sessions** · **examples shown:** 18, drawn from 31 May – 15 December 2026
 
 A UX lead who, in March 2026, stopped using AI as a writing assistant and
 rebuilt the practice around it — toolchain, delivery process, quality gates,
@@ -24,20 +24,20 @@ a real fix.
 Transcripts, PDFs, screenshots, analytics exports, legacy vendor diagrams, a competitor's live site, someone else's codebase — the input is never clean. The work is getting from that to one specification a designer can draw from, a developer can build from, and a client will sign, with the open questions named as questions instead of quietly guessed.
 
 - **Wireframes packaged for an AI-driven design handoff** — The designer received a self-contained, reviewed package rather than a raw canvas. *(Dec 2026)*
+- **Dev answer turned into a design decision** — A technical answer became a traceable product decision, with the unresolved points visible rather than buried in a conversation. *(Dec 2026)*
 - **Pivot PRD and Phase 4 backend spec authored and QA-gated** — Took a strategic pivot from decision to a build-ready, gap-checked specification in one session, catching four major spec gaps before any code was written. *(Jul 2026)*
-- **Role-specific design and development handoff packages authored from UX deliverables** — Turned a strategy-and-wireframe deliverable set into an actionable build brief for two disciplines in a single session. *(Jun 2026)*
 
-*18 further documented sessions in this area.*
+*19 further documented sessions in this area.*
 
 ### Deliver at the speed the conversation is actually moving
 
 Prototypes rebuilt before the meeting they are for. A phase deck re-cut and deployed to a live URL with twenty minutes' notice. A specification updated in the room as the decision lands, rather than reconstructed from notes a day later. The gap being closed is between a decision and the artifact that records it.
 
+- **Prototype review against a spec, then a fix guide the designer's own AI can execute** — The review rested on measured values, not impressions, and the designer received instructions that could be applied without a follow-up round of clarification. *(Dec 2026)*
 - **Phase D handoff presentation updated and deployed under time pressure** — Delivered a Phase D-accurate presentation artifact from a Phase A deck in under 20 minutes; no design work required — the structural pattern was already in the deck. *(Jun 2026)*
 - **Live client meeting UX support: Figma comment capture and real-time RBAC retrieval** — Decisions that would otherwise require a follow-up cycle were captured and locked in real time; the designer received actionable direction before the meeting ended. *(Jun 2026)*
-- **Real-time design session support for the connections page** — Zero post-meeting documentation lag — the specification was current the moment the meeting ended. *(Jun 2026)*
 
-*19 further documented sessions in this area.*
+*20 further documented sessions in this area.*
 
 ### Build the AI system that does the work, not just prompt one
 
@@ -47,17 +47,17 @@ A specialist agent roster with governed handoffs, custom MCP servers, per-agent 
 - **Corrupted knowledge base repaired by specialist agents** — The firm's agents search a clean knowledge base again, with every change traceable. *(Dec 2026)*
 - **Morning run profiled and its helper agents cut down by bundling their inputs** — API calls fell from 16 to 4 and from 26 to 10, and cache reads from 1.28M to 0.24M and from 2.91M to 1.15M. *(Nov 2026)*
 
-*85 further documented sessions in this area.*
+*89 further documented sessions in this area.*
 
 ### Catch what is wrong before it reaches the client
 
 AI produces plausible work, and plausible is the dangerous failure mode — it survives review because it reads well. So the errors get caught on this side of the handoff, not in a client's review queue: adversarial review runs as a standing gate, a second agent with a different brief, checking the claim against the source rather than against the document. It has retracted its own confirmed findings more than once.
 
 - **Two false findings caught by adding instruments rather than re-reading the evidence** — Prevented two confident but false findings from reaching a client's engineering team, and surfaced a set of undeclared infrastructure defects. *(Jul 2026)*
-- **An independent QA gate caught three defects that validation by counting had passed** — Validation now has to test effect rather than presence, and the independent gate proved its worth by catching what the builder's own checks could not. *(Oct 2026)*
-- **Caught fabricated content in the firm's knowledge base and traced it to a systemic defect** — Fabricated content was removed from a knowledge base that agents cite, and the check that caught it became part of the repair routine. *(Sep 2026)*
+- **Traced a skipped mail and calendar connector to a per-folder setting** — A silent degradation of the daily brief became a diagnosed, verified fix, so the brief stops under-reporting without warning. *(Dec 2026)*
+- **A change-approval gate asked to clear two files, and the four it actually found** — Prevented three sessions' worth of unrelated work being published under a single misdescribing commit message. *(Jul 2026)*
 
-*76 further documented sessions in this area.*
+*77 further documented sessions in this area.*
 
 ### Run all of it at a cost that survives contact with a finance team
 
@@ -73,11 +73,11 @@ Model selection treated as an architectural decision with a written routing stan
 
 Budget cuts, same-day proposal deadlines, an estimate that has to come down without the delivery quietly coming down with it. The useful move is usually to re-cut the question rather than shave the plan — and to put the sacrifice order in writing before anyone is under pressure to choose.
 
+- **Morning reconciler proposals checked against the source transcript** — 6 proposals resolved (4 applied, 1 struck as already done, 1 reshaped) and a change-log entry citing the client's acceptance. *(Dec 2026)*
 - **A five-month UX proposal drafted, adversarially reviewed by an in-house agent, and delivered inside a same-day deadline** — Delivered on the requested day, six minutes inside it, with the strategy that differentiates the offer retained rather than given away. *(Jul 2026)*
 - **A second cut removed the horizon itself, and a knowledge-base gate held its ground** — Demonstrates that the practice's AI-assisted workflow enforces its own quality bar even under time pressure. *(Aug 2026)*
-- **UX Discovery quote drafted and QA'd before send, with pre-discovery findings included** — A client-facing UX Discovery quote with scope, deliverables, and a fixed investment figure; 3 pre-discovery findings delivered alongside the quote. *(Jul 2026)*
 
-*7 further documented sessions in this area.*
+*8 further documented sessions in this area.*
 
 ---
 
@@ -111,5 +111,5 @@ contributed, what was produced, what it was worth — in a dated working record
 kept privately and available on request. This page is generated from that
 record, so the two cannot drift apart.
 
-*922 sessions recorded between 2026-03-06 and 2026-12-10; 234 of them logged but not written up. Regenerated from both sources on every update.*
+*959 sessions recorded between 2026-03-06 and 2026-12-16; 238 of them logged but not written up. Regenerated from both sources on every update.*
 
